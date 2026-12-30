@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Mukesh
 
-<!--
-**mukvrm/mukvrm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I lead cyber security work from Dubai, across technical testing and compliance.
 
-Here are some ideas to get you started:
+**What I'm building**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [eShield IT Services](https://eshielditservices.com): senior-led, fixed-price penetration testing for UAE businesses, with audit-ready reports and a free retest. Also ISO 27001, PCI DSS and UAE compliance, and vCISO services.
+- [PhishSkill](https://www.phishskill.com): security awareness and phishing simulations by email and WhatsApp, without access to anyone's inbox.
+- [CISO Skill](https://cisoskill.com): a virtual CISO platform for organisations that need security leadership without a full-time hire.
+
+**Need a security test or a vCISO?** Contact me through [eshielditservices.com](https://eshielditservices.com).
+
+Most of the public repositories here are archived forks of security tools and reading lists I have studied.
